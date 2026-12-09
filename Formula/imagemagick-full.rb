@@ -12,7 +12,6 @@ class ImagemagickFull < Formula
     strategy :github_releases
   end
 
-
   keg_only :versioned_formula
 
   depends_on "pkgconf" => :build
